@@ -5,7 +5,7 @@ Java Client for the NPPES NPI Registry API
 
 Refer to the [NPPES API Help Page](https://npiregistry.cms.hhs.gov/registry/help-api) for help on the API itself, as well as details on the data available.
 
-The **NppesClient** (the class to use to perform a search) is able to search individual providers (NPI-1) as well as organizational providers (NPI-2).
+The **NppesClient** is able to search individual providers (NPI-1) as well as organizational providers (NPI-2).
 
 In addition to the provider specific information, both the **IndividualProvider** and the **OrganizationalProvider** data objects are loaded with a:
 * List of **Address** objects
