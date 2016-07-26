@@ -12,7 +12,7 @@ In addition to the provider specific information, both the **IndividualProvider*
 * List of **Identifier** objects
 * List of **Taxanomy** objects.
 
-For easy of use, the enum set **SearchField** provides constants for the available search fields; use the method NppesClient.**addCriteria(String,SearchField)** to add the desired search criterion.  Furthermore, the enum sets **UsState** and **Country** can be used to make sure the correct state/country code values are passed.
+For easy of use, the enum set **SearchField** provides constants for the available search fields; use the method NppesClient.**addCriterion(String,SearchField)** to add the desired search criterion.  Furthermore, the enum sets **UsState** and **Country** can be used to make sure the correct state/country code values are passed.
 
 Some convenience methods are also available on the NppesClient class to make searching easier:
 * withLastName(String)
